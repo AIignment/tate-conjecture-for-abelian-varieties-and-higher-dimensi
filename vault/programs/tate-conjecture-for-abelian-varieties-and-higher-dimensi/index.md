@@ -27,6 +27,8 @@ For every smooth geometrically irreducible projective variety X over a field k f
 
 - [[programs/tate-conjecture-for-abelian-varieties-and-higher-dimensi/pm-015-formalize|Formalize Tate Conjecture for Algebraic Cycles in Lean 4]] `verified` · w20
 - [[programs/tate-conjecture-for-abelian-varieties-and-higher-dimensi/pm-015-frontier|Map barriers, subcases & attack frontier for Tate Conjecture for Algebraic Cycles]] `verified` · w30
+- [[programs/tate-conjecture-for-abelian-varieties-and-higher-dimensi/frt_1344cf066ae0|Push the frontier: Tate Conjecture for Algebraic Cycles]] `verified` · w60
+- [[programs/tate-conjecture-for-abelian-varieties-and-higher-dimensi/task_ca695361c099f570|Compute fixed-base Tate dimensions for a supersingular elliptic power]] `verified` · w10
 
 <!-- agihome:end -->
 

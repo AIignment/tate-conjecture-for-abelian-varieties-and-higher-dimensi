@@ -6,7 +6,7 @@ title: "Formalize Tate Conjecture for Algebraic Cycles in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/tate-conjecture-for-abelian-varieties-and-higher-dimensi/#step-pm-015-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Tate Co
 ### Unlocks
 
 - [[programs/tate-conjecture-for-abelian-varieties-and-higher-dimensi/pm-015-frontier|Map barriers, subcases & attack frontier for Tate Conjecture for Algebraic Cycles]]
+- [[programs/tate-conjecture-for-abelian-varieties-and-higher-dimensi/frt_1344cf066ae0|Push the frontier: Tate Conjecture for Algebraic Cycles]]
 
 <!-- agihome:end -->
 

@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Tate Conjecture for Algebra
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/tate-conjecture-for-abelian-varieties-and-higher-dimensi/#step-pm-015-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/tate-conjecture-for-abelian-varieties-and-higher-dimensi/pm-015-formalize|Formalize Tate Conjecture for Algebraic Cycles in Lean 4]]
+
+### Unlocks
+
+- [[programs/tate-conjecture-for-abelian-varieties-and-higher-dimensi/frt_1344cf066ae0|Push the frontier: Tate Conjecture for Algebraic Cycles]]
 
 <!-- agihome:end -->
 
