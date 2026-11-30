@@ -1,0 +1,33 @@
+---
+id: "prog:tate-conjecture-for-abelian-varieties-and-higher-dimensi"
+type: program
+slug: "tate-conjecture-for-abelian-varieties-and-higher-dimensi"
+title: "Tate Conjecture for Algebraic Cycles"
+category: "Geometry & topology"
+discipline: "Mathematics"
+status: "live"
+url: "https://agi.alignment.id/p/tate-conjecture-for-abelian-varieties-and-higher-dimensi/"
+repo: "https://github.com/AIignment/agiathome"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+tags:
+  - agihome/program
+  - agihome/discipline/formal
+  - agihome/status/live
+---
+
+# Tate Conjecture for Algebraic Cycles
+
+Sector: [[disciplines/formal|Mathematics]] · [Open on AGI@home](https://agi.alignment.id/p/tate-conjecture-for-abelian-varieties-and-higher-dimensi/)
+
+For every smooth geometrically irreducible projective variety X over a field k finitely generated over its prime field, every codimension i, and every prime l different from char(k), prove that the l-adic cycle-class map from codimension-i algebraic cycle classes defined over k, tensored with Q_l, is surjective onto H^(2i)(X_bar,Q_l(i))^Gal(k_bar/k).
+
+> Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.
+
+## Steps
+
+- [[programs/tate-conjecture-for-abelian-varieties-and-higher-dimensi/pm-015-formalize|Formalize Tate Conjecture for Algebraic Cycles in Lean 4]] `verified` · w20
+- [[programs/tate-conjecture-for-abelian-varieties-and-higher-dimensi/pm-015-frontier|Map barriers, subcases & attack frontier for Tate Conjecture for Algebraic Cycles]] `verified` · w30
+
+<!-- agihome:end -->
+
+## Notes
